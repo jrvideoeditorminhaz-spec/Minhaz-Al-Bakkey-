@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>আমার পোর্টফোলিও</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav class="container">
+        <h2 class="logo">My<span>Portfolio.</span></h2>
+
+        <button id="menuBtn">☰</button>
+
+        <ul id="navLinks">
+            <li><a href="#home">হোম</a></li>
+            <li><a href="#about">আমার সম্পর্কে</a></li>
+            <li><a href="#projects">প্রজেক্ট</a></li>
+            <li><a href="#contact">যোগাযোগ</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="hero container" id="home">
+    <div>
+        <p class="tag">আমার পোর্টফোলিওতে স্বাগতম</p>
+        <h1>আমি একজন <span>ক্রিয়েটিভ প্রফেশনাল</span></h1>
+        <p>
+            আমি সৃজনশীল কাজ, ডিজিটাল প্রযুক্তি এবং
+            নতুন নতুন অভিজ্ঞতা তৈরি করতে ভালোবাসি।
+        </p>
+
+        <div class="buttons">
+            <a href="#projects" class="btn">আমার কাজ দেখুন</a>
+            <a href="#contact" class="btn outline">যোগাযোগ করুন</a>
+        </div>
+    </div>
+</section>
+
+<section id="about" class="container section">
+    <h2>আমার <span>সম্পর্কে</span></h2>
+
+    <div class="about-grid">
+        <div class="profile">👨‍💻</div>
+
+        <div>
+            <h3>হ্যালো! আমি [আপনার নাম]</h3>
+            <p>
+                আমি একজন সৃজনশীল এবং পরিশ্রমী ব্যক্তি।
+                নতুন দক্ষতা অর্জন, মানসম্মত কাজ তৈরি
+                এবং প্রতিনিয়ত নিজেকে উন্নত করাই আমার লক্ষ্য।
+            </p>
+
+            <h3>আমার দক্ষতা</h3>
+            <div class="skills">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+                <span>Video Editing</span>
+                <span>Graphic Design</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="projects" class="container section">
+    <h2>আমার <span>প্রজেক্ট</span></h2>
+    <p class="description">আমার নির্বাচিত কিছু কাজ।</p>
+
+    <div class="projects-grid">
+
+        <div class="project-card">
+            <div class="project-image">💻</div>
+            <h3>ওয়েব ডিজাইন</h3>
+            <p>আধুনিক এবং রেসপন্সিভ ওয়েবসাইট ডিজাইন।</p>
+            <a href="#">প্রজেক্ট দেখুন →</a>
+        </div>
+
+        <div class="project-card">
+            <div class="project-image">🎬</div>
+            <h3>ভিডিও এডিটিং</h3>
+            <p>প্রফেশনাল ভিডিও এডিটিং ও মোশন গ্রাফিক্স।</p>
+            <a href="#">প্রজেক্ট দেখুন →</a>
+        </div>
+
+        <div class="project-card">
+            <div class="project-image">🎨</div>
+            <h3>গ্রাফিক ডিজাইন</h3>
+            <p>পোস্টার, থাম্বনেইল এবং সোশ্যাল মিডিয়া ডিজাইন।</p>
+            <a href="#">প্রজেক্ট দেখুন →</a>
+        </div>
+
+    </div>
+</section>
+
+<section id="contact" class="container section">
+    <h2>যোগাযোগ <span>করুন</span></h2>
+    <p class="description">আপনার মতামত বা কাজের প্রস্তাব জানাতে পারেন।</p>
+
+    <form id="contactForm">
+        <input type="text" placeholder="আপনার নাম" required>
+        <input type="email" placeholder="আপনার ইমেইল" required>
+        <textarea placeholder="আপনার মেসেজ লিখুন..." required></textarea>
+        <button type="submit" class="btn">মেসেজ পাঠান</button>
+    </form>
+</section>
+
+<footer>
+    <p>© 2026 আমার পোর্টফোলিও | সর্বস্বত্ব সংরক্ষিত</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
